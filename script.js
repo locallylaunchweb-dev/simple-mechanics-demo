@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const f=document.getElementById('serviceForm');if(f)f.addEventListener('submit',e=>{e.preventDefault();document.getElementById('msg').textContent='Demo complete ✓ A live version could route this organized request to Simple Mechanics.'})});
